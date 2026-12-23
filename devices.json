@@ -1,0 +1,26 @@
+{
+  "8592417837": {
+    "unique_device_id": "Google|fd8408ca-a9cc-4ef7-afe3-428f223aeda1",
+    "client_ip": "103.145.210.142",
+    "brand": "samsung",
+    "model": "samsung SM-E135F"
+  },
+  "8592570807": {
+    "unique_device_id": "Google|52b90578-a3a4-45b9-9704-25963902be9d",
+    "client_ip": "103.145.210.142",
+    "brand": "samsung",
+    "model": "samsung SM-E135F"
+  },
+  "8597295313": {
+    "unique_device_id": "Google|9b609ef5-2c2e-48db-9a7a-6b3797e086b8",
+    "client_ip": "37.125.110.153",
+    "brand": "samsung",
+    "model": "samsung SM-E135F"
+  },
+  "8539117213": {
+    "unique_device_id": "Google|9e46b039-9688-4497-9f2d-d893ab902588",
+    "client_ip": "37.125.110.153",
+    "brand": "samsung",
+    "model": "samsung SM-E135F"
+  }
+}
